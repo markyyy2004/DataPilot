@@ -1,0 +1,34 @@
+# DataPilot Requirements
+# Core framework
+streamlit>=1.35.0
+
+# Data handling
+pandas>=2.0.0
+numpy>=1.26.0
+openpyxl>=3.1.0
+
+# Statistics & ML
+scipy>=1.11.0
+scikit-learn>=1.4.0
+xgboost>=2.0.0
+
+# Explainability
+shap>=0.45.0
+
+# Visualisation
+plotly>=5.18.0
+matplotlib>=3.8.0
+
+# Report export
+reportlab>=4.0.0
+
+# AI / LLM
+# Ollama uses its local HTTP API via Python standard library.
+# No LLM SDK is required.
+
+# Utilities
+python-dotenv>=1.0.0
+
+# Testing
+pytest>=7.4.0
+pytest-cov>=4.1.0

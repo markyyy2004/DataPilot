@@ -1,0 +1,90 @@
+# Environment & secrets
+.env
+.env.*
+*.env
+!.env.example
+
+# Backup & obsolete local files
+.env.example.backup
+requirements.txt.backup
+*.backup
+*.bak
+modules/genai_anthropic_backup.py
+
+# Python caches & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env/
+ENV/
+
+# Pytest & coverage outputs
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+*.duckdb
+
+# Logs & temporary files
+*.log
+logs/
+*.tmp
+*.temp
+tmp/
+temp/
+*.swp
+*.swo
+*~
+
+# Generated reports & exports
+reports/
+exports/
+outputs/
+datapilot_report_*
+datapilot_chat.*
+evidence_*.json
+
+# Datasets (potentially large or sensitive)
+data/*.csv
+!data/student_performance.csv
+data/*.xlsx
+data/*.xls
+data/*.json
+data/*.parquet
+data/*.tsv
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# IDE & OS files
+.vscode/
+.idea/
+*.code-workspace
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# Streamlit secrets
+.streamlit/secrets.toml
